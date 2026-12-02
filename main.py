@@ -8,7 +8,7 @@ Deterministic: no network, no clock, no randomness.
 import os
 
 LINE = (
-    "v2.9.1: Password reset #9 this month. Answered the security question, "
+    "v2.9.1: Password reset #9 this month. Answered security question, "
     "entered the verification code, chose a new password. "
     "It was the old password."
 )
